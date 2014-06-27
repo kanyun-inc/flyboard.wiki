@@ -2,7 +2,7 @@
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- POST | /api/records/:uuid | Record | - | 添加一个 record，Data Collector API
+ POST | /api/projects/:uuid/data_sources/:key | Record | - | 添加一个 record，Data Collector API
 
 #### Record
 ```javascript
