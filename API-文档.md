@@ -2,7 +2,7 @@
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- POST | /api/projects/:uuid/data_sources/:key | Record | - | 添加一个 record，Data Collector API eg./api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227.data_sources/loginUser
+ POST | /api/projects/:uuid/data_sources/:key  eg./api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227.data_sources/loginUser| Record | - | 添加一个 record，Data Collector API
 
 #### Record
 ```javascript
