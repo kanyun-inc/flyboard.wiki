@@ -2,6 +2,8 @@
 
 ## Number
 
+type: 1
+
 Number 显示一个数字以及一个折线图。
 
 配置如下
