@@ -67,9 +67,11 @@
 ```javascript
 {
     "id": 1, // 创建不需要 id
-    "name": "foo"
+    "dashboard_id": 1, 
+    "config": {} // widget 配置
 }
 ```
+不同的 widget 有着不同的 config 结构，详情参考 [widget 配置](https://github.com/yuantiku/flyboard/wiki/Widget-%E9%85%8D%E7%BD%AE)
 
 ### data_sources
 
