@@ -2,15 +2,18 @@
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login-user| Record | - | 添加一个 record，Data Collector API
+ POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user| Record | - | 添加一个 record，Data Collector API
 
 #### Record
 ```javascript
 {
     "value": 100,
-    "year": 2014,
-    "month": 6,
-    "day": 24
+    "year": 2014, // 可选
+    "month": 6, // 可选, 1-12
+    "day": 24, // 可选, 1-31
+    "hour": 23, // 可选, 0-23
+    "minute": 12, // 可选, 0-59
+    "second": 0 // 可选, 0-59
 }
 ```
 
