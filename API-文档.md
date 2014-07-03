@@ -49,7 +49,22 @@
 ```javascript
 {
     "id": 1, // 创建不需要 id
-    "name": "foo"
+    "name": "foo",
+    "config": {
+        "layout": [{ // 配置 dashboard 中各个 widget 的布局，每个数组代表一行，通过 columns 来控制 widget 的宽度
+            "id": 1, // widget id
+            "columns": 6 // columns 的范围是 [1-12] 的整数
+        }, [ // 数组代表一个新的 widget 容器，容器内各个 widget 的 columns 之和不能大于 12
+            [{
+                "id": 2,
+                "columns": 6
+            }],
+            [{
+                "id": 3,
+                "columns": 6
+            }]
+        ]
+    }
 }
 ```
 
