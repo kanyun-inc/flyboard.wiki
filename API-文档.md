@@ -82,6 +82,7 @@
 ```javascript
 {
     "id": 1, // 创建不需要 id
+    "type": 1, // widget 的类型，详见 widget 配置
     "dashboard_id": 1, 
     "config": {} // widget 配置
 }
