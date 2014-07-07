@@ -57,7 +57,7 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
                 {
                 "columns": [
                     {
-                        "span": 6,
+                        "span": 6, // span 取值范围是 1-12，同一个 row 中所有的 span 加合不能超过 12
                         "id": 1
                     },
                     {
@@ -79,6 +79,8 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
     }
 }
 ```
+
+以上的配置对应于以下的 layout 效果
 
 ```
 +-------------------+-------------------+
