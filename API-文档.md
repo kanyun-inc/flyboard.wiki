@@ -133,8 +133,8 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
 ```javascript
 {
     "id": 1, // 创建不需要 id,
-    "uuid": "550e8400-e29b-41d4-a716-446655440000", // 创建时服务器自动生成
+    "key": "login.user",
     "project_id": 1, 
-    "name": "foo"
+    "name": "登录用户数"
 }
 ```
