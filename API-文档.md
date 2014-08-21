@@ -124,9 +124,9 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
  GET | /api/data_sources | DataSource | - | 获取所有的 data_source
- GET | /api/data_sources/:id | DataSource | 根据 id 获取 data_source
- GET | /api/data_sources/:folder_id | DataSource | 获取属于某个folder_id的所有data_source
- POST | /api/data_sources | DataSource | DataSource | 新建一个 data_source
+ GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
+ GET | /api/data_sources/:folder_id | DataSource ｜folder_id | 获取属于某个folder_id的所有data_source
+ POST | /api/data_sources?folder_id= | DataSource | DataSource | 新建一个 data_source
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
  DELETE | /api/data_sources/:id | - | - | 删除 data_source
 
@@ -137,7 +137,7 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
     "key": "login.user",
     "project_id": 1, 
     "name": "登录用户数",
-    "folder_id": 1
+    "folder_id": 1  //可选
 }
 ```
 
@@ -145,18 +145,17 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user| Record | - | 添加一个 record，Data Collector API
-GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 | Record | － | 返回某个data_source的所有records，limit参数可选，表示返回limit个Record
+ GET  | /api/folders/:id | Folder | id | 返回某个folder
+ GET  | /api/folders/:parent_id/folders | Folder | folder_id | 返回属于某个folder_id的所有folders
+ POST | /api/folders| Folder | - | 添加一个 folder
+ PUT  | /api/folders/:id | Folder | Folder | 更新 folder
+ DELETE | /api/folders/:id?recursive= | - | - | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
 
-#### Record
+#### Folder
 ```javascript
 {
-    "value": 100,
-    "year": 2014, // 可选
-    "month": 6, // 可选, 1-12
-    "day": 24, // 可选, 1-31
-    "hour": 23, // 可选, 0-23
-    "minute": 12, // 可选, 0-59
-    "second": 0 // 可选, 0-59
+    "id": 1, // 创建不需要 id
+    "name": xxx,
+    "parent_id": 2, // 可选
 }
 ```
