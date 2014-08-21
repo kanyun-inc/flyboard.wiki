@@ -126,7 +126,7 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
  GET | /api/data_sources | DataSource | - | 获取所有的 data_source
  GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
  GET | /api/data_sources/:folder_id | DataSource ｜folder_id | 获取属于某个folder_id的所有data_source
- POST | /api/data_sources?folder_id= | DataSource | DataSource | 新建一个 data_source
+ POST | /api/data_sources | DataSource | DataSource | 新建一个 data_source
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
  DELETE | /api/data_sources/:id | - | - | 删除 data_source
 
