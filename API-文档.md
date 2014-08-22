@@ -4,6 +4,7 @@
  --- | --- | --- | --- | ---
  POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user| Record | - | 添加一个 record，Data Collector API
 GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 | Record | － | 返回某个data_source的所有records，limit参数可选，表示返回limit个Record
+DELETE | /api/records/:id | - | - | 删除record
 
 #### Record
 ```javascript
@@ -125,8 +126,9 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
  --- | --- | --- | --- | ---
  GET | /api/data_sources | DataSource | - | 获取所有的 data_source
  GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
- GET | /api/data_sources/:folder_id | DataSource ｜folder_id | 获取属于某个folder_id的所有data_source
- POST | /api/data_sources | DataSource | DataSource | 新建一个 data_source
+ GET | /api/data_sources/:id/records | Record | - | 获取某个data_source的所有record
+ GET | /api/folders/:id/data_sources | DataSource ｜id | 获取属于id的folder的所有data_source
+ POST | /api/data_sources | DataSource | - | 新建一个 data_source
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
  DELETE | /api/data_sources/:id | - | - | 删除 data_source
 
