@@ -148,6 +148,7 @@ DELETE | /api/records/:id | - | - | 删除record
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
  GET  | /api/folders/:id | Folder | - | 返回某个folder
+ GET  | /api/folders | Folder | - | 返回所有folders
  GET  | /api/folders/:parent_id/folders | Folder | - | 返回属于某个folder_id的所有folders
  POST | /api/folders| Folder | - | 添加一个 folder
  PUT  | /api/folders/:id | Folder | - | 更新 folder
