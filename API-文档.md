@@ -127,7 +127,7 @@ DELETE | /api/records/:id | - | - | 删除record
  GET | /api/data_sources | DataSource | - | 获取所有的 data_source
  GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
  GET | /api/data_sources/:id/records | Record | - | 获取某个data_source的所有record
- GET | /api/folders/:id/data_sources | DataSource ｜id | 获取属于id的folder的所有data_source
+ GET | /api/folders/:id/data_sources | DataSource | id | 获取属于id的folder的所有data_source
  POST | /api/data_sources | DataSource | - | 新建一个 data_source
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
  DELETE | /api/data_sources/:id | - | - | 删除 data_source
