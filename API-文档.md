@@ -145,11 +145,11 @@ GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 |
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- GET  | /api/folders/:id | Folder | id | 返回某个folder
- GET  | /api/folders/:parent_id/folders | Folder | folder_id | 返回属于某个folder_id的所有folders
+ GET  | /api/folders/:id | Folder | - | 返回某个folder
+ GET  | /api/folders/:parent_id/folders | Folder | - | 返回属于某个folder_id的所有folders
  POST | /api/folders| Folder | - | 添加一个 folder
- PUT  | /api/folders/:id | Folder | Folder | 更新 folder
- DELETE | /api/folders/:id?recursive= | - | - | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
+ PUT  | /api/folders/:id | Folder | - | 更新 folder
+ DELETE | /api/folders/:id | - | recursive | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
 
 #### Folder
 ```javascript
