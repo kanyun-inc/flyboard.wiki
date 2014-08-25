@@ -125,9 +125,8 @@ DELETE | /api/records/:id | - | - | 删除record
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- GET | /api/data_sources | DataSource | - | 获取所有的 data_source
+ GET | /api/data_sources | DataSource | folder_id | 获取所有的 data_source;如果传递了folder_id参数，当folder_id为0，获取所有不属于任何folder的data_source，否则获取属于该folder_id的data_source
  GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
- GET | /api/folders/:id/data_sources | DataSource | id | 获取属于id的folder的所有data_source
  POST | /api/data_sources | DataSource | - | 新建一个 data_source
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
  DELETE | /api/data_sources/:id | - | - | 删除 data_source
