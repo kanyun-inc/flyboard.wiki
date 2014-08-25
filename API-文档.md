@@ -54,29 +54,7 @@ DELETE | /api/records/:id | - | - | 删除record
     "id": 1, // 创建不需要 id
     "name": "foo",
     "config": {
-        "layout": {
-            "rows": [
-                {
-                "columns": [
-                    {
-                        "span": 6, // span 取值范围是 1-12，同一个 row 中所有的 span 加合不能超过 12
-                        "id": 1
-                    },
-                    {
-                        "span": 6,
-                        "id": 2
-                    }
-                ]
-            },
-            {
-                "columns": [
-                    {
-                        "span": 12,
-                        "id": 3
-                    }
-                ]
-            }
-            ]
+        "layout": []
         }
     }
 }
