@@ -24,5 +24,11 @@ config字段中保存维度信息。
 
 打数据时将维度信息作为参数传入。
 
-?course=english&class_time=xxx
+例如：?course=english&class_time=xxx
 
+###Widget
+
+ | 单数据源Widget | 多数据源Widget
+--- | --- | --- 
+Widget | Number, Donut | Spline, Pie, Column
+ 方案 | 单数据源；支持对“无维度”，“单维度”，“多维度”的“聚合（Splice）”；| 多数据源；支持2种模式，（1）“单数据源拆分（Drilldown）”模式，对一个数据源按某个维度拆分数据；（2）“多数据源聚合（Splice）”模式，每个数据源支持“无维度”，“单维度”，“多维度”的聚合
