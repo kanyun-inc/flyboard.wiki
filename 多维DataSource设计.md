@@ -18,3 +18,9 @@ config字段中保存维度信息。
        }]
     }
 }
+
+###Record
+
+打数据时将维度信息作为参数传入。
+
+/api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user<b>?course=english&class_time=xxx</b>
