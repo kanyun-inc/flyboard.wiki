@@ -119,8 +119,8 @@ DELETE | /api/records/:id | - | - | 删除record
     "folder_id": 1  //可选
     "config":{
         "dimensions": [{     //可选
-            "key": "course"，
-            "name": 课程,
+            "key": "course",
+            "name": "课程",
             "type": "string"    //不需要填写，默认都是string
         }]
     }
