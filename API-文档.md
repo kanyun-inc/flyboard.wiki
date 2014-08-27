@@ -2,7 +2,7 @@
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user| Record | - | 添加一个 record，Data Collector API
+ POST | /api/projects/dcbcca90-fdcd-11e3-bb63-0109305c3227/data_sources/login.user| Record | 维度（可选） | 添加一个 record，Data Collector API  如果dataSource有维度，就需要有维度参数: ?course=english&period=xxx
 GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 | Record | － | 返回某个data_source的所有records，limit参数可选，表示返回limit个Record
 GET | /api/data_sources/:id/records | Record | - | 获取某个data_source的所有record
 DELETE | /api/records/:id | - | - | 删除record
@@ -117,6 +117,13 @@ DELETE | /api/records/:id | - | - | 删除record
     "project_id": 1, 
     "name": "登录用户数",
     "folder_id": 1  //可选
+    "config":{
+        "dimensions": [{     //可选
+            "key": "course"，
+            "name": 课程,
+            "type": "string"    //不需要填写，默认都是string
+        }]
+    }
 }
 ```
 
