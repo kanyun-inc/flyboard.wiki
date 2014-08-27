@@ -1,4 +1,7 @@
 ###DataSource
+
+config字段中保存维度信息。
+
 ```javascript
 {
     "config":{
