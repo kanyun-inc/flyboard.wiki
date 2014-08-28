@@ -22,9 +22,21 @@ config字段中保存维度信息。
 
 ###Record
 
-打数据时将维度信息作为参数传入。
+打数据时加入维度信息，如：
 
-例如：?course=english&class_time=xxx
+```javascript
+{
+    "value": 100,
+    "year": 2014,
+    "month": 7,
+    "day": 3,
+    "hour": 16,
+    "minute": 0,
+    "second": 0,
+    "course": 'english',
+    "class_time"    //维度信息，维度个数为2，与dataSource中配置的维度个数一致，名称"course"与"class_time"，与dataSource中对应
+}
+```
 
 ###Widget
 
