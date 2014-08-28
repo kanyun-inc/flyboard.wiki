@@ -34,7 +34,7 @@ config字段中保存维度信息。
     "minute": 0,
     "second": 0,
     "course": 'english',
-    "class_time"    //共2个维度，与dataSource中配置的维度个数一致，名称"course"与"class_time"，与dataSource中对应
+    "class_time": "xxx"    //共2个维度，与dataSource中配置的维度个数一致，名称"course"与"class_time"，与dataSource中对应
 }
 ```
 
