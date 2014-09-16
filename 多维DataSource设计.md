@@ -63,9 +63,7 @@ Widget中保存的dimensions结构为：
                 "name": "课时",
                 "type": "string"    //不需要填写，默认都是string
              }]
-        }],
-        "name": "xxx",
-        ……
+        }]
     }
 }
 ```
