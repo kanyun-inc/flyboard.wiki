@@ -6,6 +6,7 @@
 GET  | /api/data_sources/:id/records 或 /api/data_sources/:id/records?limit=3 | Record | － | 返回某个data_source的所有records，limit参数可选，表示返回limit个Record
 GET | /api/data_sources/:id/records | Record | - | 获取某个data_source的所有record
 DELETE | /api/records/:id | - | - | 删除record
+DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source的所有record
 
 #### Record
 ```javascript
