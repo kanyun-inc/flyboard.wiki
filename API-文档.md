@@ -117,7 +117,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- GET | /api/dashboards/:dashboardId/widgets | Widget | - | 获取所有的 widget
+ GET | /api/dashboards/:dashboardId/widgets | Widget | - | 获取某个 dashboard 中的所有 widget
  GET | /api/dashboards/:dashboardId/widgets/:id | Widget ｜ － | 根据 id 获取 widget
  POST | /api/dashboards/:dashboardId/widgets | Widget | Widget | 新建一个 widget
  PUT | /api/dashboards/:dashboardId/widgets/:id | Widget | Widget | 更新 widget
