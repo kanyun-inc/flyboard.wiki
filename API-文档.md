@@ -55,11 +55,11 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
  GET  | /api/folders/:id | Folder | - | 返回某个folder
- GET  | /api/folders | Folder | - | 返回所有folders
- GET  | /api/folders/:parent_id/folders | Folder | - | 返回属于某个folder_id的所有folders
- POST | /api/folders| Folder | - | 添加一个 folder
+ GET  | /api/folders | Folder | [project_id]: 返回某个project的所有folder; | 返回所有folders
+ GET  | /api/folders/:parent_id/folders | Folder | [project_id]: 返回某个project的所有folder; | 返回属于某个folder_id的所有子folders，如果parent_id为空，返回所有不属于其他folder的folders
+ POST | /api/folders| Folder | - | 新建一个 folder
  PUT  | /api/folders/:id | Folder | - | 更新 folder
- DELETE | /api/folders/:id | - | recursive | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
+ DELETE | /api/folders/:id | - | [recursive]: 是否递归删除属于该folder的子folders和dataSouces; | 删除folder。如果recursive==true, 递归删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为属于当前folder的父folder
 
 #### Folder
 ```javascript
