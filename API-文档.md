@@ -39,7 +39,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
     "key": "login.user",
     "project_id": 1, 
     "name": "登录用户数",
-    "folder_id": 1  //可选
+    "folder_id": 1  //可选，没有设置此属性，表示该dataSource不属于任何folder
     "config":{
         "dimensions": [{     //可选
             "key": "course",    //打Record时用到的维度参数名称
