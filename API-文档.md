@@ -66,6 +66,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 {
     "id": 1, // 创建不需要 id
     "name": xxx,
+    "project_id": 1,
     "parent_id": 2, // 可选
 }
 ```
@@ -75,7 +76,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
  GET | /api/projects | Project | - | 获取所有的 project
- GET | /api/projects/:id | Project | 根据 id 获取 project
+ GET | /api/projects/:id | Project | - | 根据 id 获取 project
  POST | /api/projects | Project | Project | 新建一个 project
  PUT | /api/projects/:id | Project | Project | 更新 project
  DELETE | /api/projects/:id | - | - | 删除 project
@@ -92,7 +93,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- GET | /api/dashboards | Dashboard | - | 获取所有的 dashboard
+ GET | /api/dashboards | Dashboard | [project_id]: 返回属于某个project的dashboards; | 获取dashboard列表
  GET | /api/dashboards/:id | Dashboard ｜ － | 根据 id 获取 dashboard
  POST | /api/dashboards | Dashboard | Dashboard | 新建一个 dashboard
  PUT | /api/dashboards/:id | Dashboard | Dashboard | 更新 dashboard
@@ -103,6 +104,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 {
     "id": 1, // 创建不需要 id
     "name": "foo",
+    "project_id": 1,
     "config": {
         "layout": []
         }
