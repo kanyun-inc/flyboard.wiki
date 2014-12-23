@@ -22,6 +22,54 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 }
 ```
 
+### data_sources
+
+ 方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET | /api/data_sources | DataSource | folder_id | 获取所有的 data_source;如果传递了folder_id参数，当folder_id为0，获取所有不属于任何folder的data_source，否则获取属于该folder_id的data_source
+ GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
+ POST | /api/data_sources | DataSource | - | 新建一个 data_source
+ PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
+ DELETE | /api/data_sources/:id | - | - | 删除 data_source
+
+#### DataSource
+```javascript
+{
+    "id": 1, // 创建不需要 id,
+    "key": "login.user",
+    "project_id": 1, 
+    "name": "登录用户数",
+    "folder_id": 1  //可选
+    "config":{
+        "dimensions": [{     //可选
+            "key": "course",    //打Record时用到的维度参数名称
+            "name": "课程",
+            "type": "string"    //不需要填写，默认都是string
+        }]
+    }
+}
+```
+
+### folders
+
+方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET  | /api/folders/:id | Folder | - | 返回某个folder
+ GET  | /api/folders | Folder | - | 返回所有folders
+ GET  | /api/folders/:parent_id/folders | Folder | - | 返回属于某个folder_id的所有folders
+ POST | /api/folders| Folder | - | 添加一个 folder
+ PUT  | /api/folders/:id | Folder | - | 更新 folder
+ DELETE | /api/folders/:id | - | recursive | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
+
+#### Folder
+```javascript
+{
+    "id": 1, // 创建不需要 id
+    "name": xxx,
+    "parent_id": 2, // 可选
+}
+```
+
 ### project
 
  方法 | URL | 返回值 | 参数 | 说明
@@ -100,51 +148,3 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 }
 ```
 不同的 widget 有着不同的 config 结构，详情参考 [widget 配置](https://github.com/yuantiku/flyboard/wiki/Widget-%E9%85%8D%E7%BD%AE)
-
-### data_sources
-
- 方法 | URL | 返回值 | 参数 | 说明
- --- | --- | --- | --- | ---
- GET | /api/data_sources | DataSource | folder_id | 获取所有的 data_source;如果传递了folder_id参数，当folder_id为0，获取所有不属于任何folder的data_source，否则获取属于该folder_id的data_source
- GET | /api/data_sources/:id | DataSource  ｜ id | 根据 id 获取 data_source
- POST | /api/data_sources | DataSource | - | 新建一个 data_source
- PUT | /api/data_sources/:id | DataSource | DataSource | 更新 data_source
- DELETE | /api/data_sources/:id | - | - | 删除 data_source
-
-#### DataSource
-```javascript
-{
-    "id": 1, // 创建不需要 id,
-    "key": "login.user",
-    "project_id": 1, 
-    "name": "登录用户数",
-    "folder_id": 1  //可选
-    "config":{
-        "dimensions": [{     //可选
-            "key": "course",    //打Record时用到的维度参数名称
-            "name": "课程",
-            "type": "string"    //不需要填写，默认都是string
-        }]
-    }
-}
-```
-
-### folders
-
-方法 | URL | 返回值 | 参数 | 说明
- --- | --- | --- | --- | ---
- GET  | /api/folders/:id | Folder | - | 返回某个folder
- GET  | /api/folders | Folder | - | 返回所有folders
- GET  | /api/folders/:parent_id/folders | Folder | - | 返回属于某个folder_id的所有folders
- POST | /api/folders| Folder | - | 添加一个 folder
- PUT  | /api/folders/:id | Folder | - | 更新 folder
- DELETE | /api/folders/:id | - | recursive | 删除folder。如果recursive==true, 删除属于该folder的所有子folder和data_source；否则，将其子folder和data_source修改为从属于该folder的父folder
-
-#### Folder
-```javascript
-{
-    "id": 1, // 创建不需要 id
-    "name": xxx,
-    "parent_id": 2, // 可选
-}
-```
