@@ -158,6 +158,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 ```
 不同的 widget 有着不同的 config 结构，详情参考 [widget 配置](https://github.com/yuantiku/flyboard/wiki/Widget-%E9%85%8D%E7%BD%AE)
 
+###用户系统
 
 #### User
 
