@@ -205,8 +205,11 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
- GET | /api/user_roles | userRole | []
-
+ GET | /api/user_roles | userRole | [user_id]: 返回某User的所有userRole列表; [role_id]: 返回某Role的所有userRole列表; [project_id]:返回某project的userRole列表; | -
+ GET | /api/user_roles/:id | userRole | - | 根据id返回userRole
+ POST | /api/user_roles | userRole | userRole | 新建userRole
+ PUT | /api/user_roles/:id | userRole | userRole | 更新userRole
+ DELETE | /api/user_roles/:id | - | - | 删除userRole
 
 ### userRole
 
