@@ -1,4 +1,4 @@
-<b>添加了用户认证后，单独发送api请求时需要带有token参数</b>
+<b>添加了用户认证后，单独发送api请求时需要带有token参数，token参数可通过api获得。</b>
 
 ### records
 
@@ -168,6 +168,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  --- | --- | --- | --- | ---
  GET | /api/users/current | User | - | 返回当前登录用户
  PUT | /api/users/salt_reset/:id | User | - | 重置用户的salt值
+ GET | /api/users/token/:id | token | - | 返回某一用户的token
  GET | /api/users | User | - | 返回所有用户
  GET | /api/users/:id | User | - | 根据id返回某个用户
  POST | /api/users | User | User | 新建一个 user
