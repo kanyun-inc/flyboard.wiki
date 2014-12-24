@@ -175,7 +175,9 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 ### User
 ```javascript
 {
-    "email": "abc@abs.com"
+    "id": 1, //创建不需要id
+    "email": "abc@abs.com",
+    "salt": "8sfdjUds3sdfa" //随机字符串。创建不需要salt，会自动生成
 }
 ```
 
@@ -192,10 +194,12 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 ### Role
 ```javascript
 {
+    "id": 1,  //创建不需要id
     "name": "admin",
     "scope": 2  //表示global权限，可以操作任何Project
 }
 {
+    "id": 3, //创建不需要id
     "name": "member",
     "scope": 2  //表示local权限，只能操作指定的Project
 }
@@ -215,6 +219,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 
 ```javascript
 {
+    "id": 1,  //创建不需要id
     "user_id": 1,
     "role_id": 3,
     "project_id": 5  //当role具有global权限时，project_id应设置为0，表明有权操作所有project；否则，设为某一project的id，表明有权操作该project
