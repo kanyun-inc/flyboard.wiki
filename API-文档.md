@@ -227,3 +227,13 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  --- | --- | --- | --- | ---
  GET | /api/role_privileges | rolePrivilege | [role_id]: 返回某个Role的所有权限; | 返回Role的权限列表
  POST | /api/role_privileges | rolePrivilege | rolePrivilege | 添加一个rolePrivilege
+
+### RolePrivilege
+
+```javascript
+{
+    "resource": "PROJECT",
+    "operation": "GET",
+    "role_id": 1
+}
+```
