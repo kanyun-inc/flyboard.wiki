@@ -173,9 +173,30 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  DELETE | /api/users/:id | - | - | 删除 user
 
 ### User
-```
+```javascript
 {
-    "email": abc@abs.com
+    "email": "abc@abs.com"
 }
 ```
 
+### roles
+
+方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET | /api/roles | Role | - | 返回所有Role
+ GET | /api/roles/:id | Role | - | 根据id返回Role
+ POST | /api/roles | Role | Role | 新建Role
+ PUT | /api/roles/:id | Role | Role | 更新Role
+ DELETE | /api/roles/:id | - | - | 删除Role
+ 
+### Role
+```javascript
+{
+    "name": "admin",
+    "scope": 2  //表示global权限，可以操作任何Project
+}
+{
+    "name": "member",
+    "scope": 2  //表示local权限，只能操作指定的Project
+}
+```
