@@ -1,4 +1,4 @@
-<b>添加了用户认证后，单独发送api请求时需要带有token参数，token参数可通过api获得。</b>
+<b>注意：添加了用户认证后，单独发送api请求时需要带有token参数，token参数可通过api获得。</b>
 
 ### records
 
