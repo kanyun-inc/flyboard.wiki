@@ -106,12 +106,36 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
     "name": "foo",
     "project_id": 1,
     "config": {
-        "layout": []
-        }
+        "layout": [{
+            "id": 1,
+            "first_grid": [0,0]
+            "last_grid": [5,5]
+        },
+        {
+            "id": 3,
+            "first_grid": [0,6],
+            "last_grid": [5,11]
+        },
+        {
+            "id": 5,
+            "first_grid": [6,0],
+            "last_grid": [11,11]
+        }]
     }
 }
 ```
 
+```
+ ---------------------------------
+|                |                |
+|    widget_1    |    widget_3    |
+|                |                |
+ ---------------------------------
+|                                 |
+|            widget_5             |
+|                                 |
+ ---------------------------------
+```
 
 ### widget
 
