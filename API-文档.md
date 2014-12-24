@@ -157,3 +157,16 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 }
 ```
 不同的 widget 有着不同的 config 结构，详情参考 [widget 配置](https://github.com/yuantiku/flyboard/wiki/Widget-%E9%85%8D%E7%BD%AE)
+
+
+#### User
+
+方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET | /api/users/current | User | - | 返回当前登录用户
+ PUT | /api/users/salt_reset/:id | User ｜ － | 重置用户的salt值
+ GET | /api/users | User | - | 返回所有用户
+ GET | /api/users/:id | User | - | 根据id返回某个用户
+ POST | /api/users | User | User | 新建一个 user
+ PUT | /api/users/:id | User | User | 更新 user
+ DELETE | /api/users/:id | - | - | 删除 user
