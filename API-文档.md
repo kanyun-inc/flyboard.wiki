@@ -71,7 +71,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 }
 ```
 
-### project
+### projects
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
@@ -89,7 +89,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 }
 ```
 
-### dashboard
+### dashboards
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
@@ -137,7 +137,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  ---------------------------------
 ```
 
-### widget
+### widgets
 
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
@@ -160,7 +160,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
 
 ###用户系统
 
-#### User
+#### users
 
 方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
@@ -171,3 +171,11 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  POST | /api/users | User | User | 新建一个 user
  PUT | /api/users/:id | User | User | 更新 user
  DELETE | /api/users/:id | - | - | 删除 user
+
+### User
+```
+{
+    "email": abc@abs.com
+}
+```
+
