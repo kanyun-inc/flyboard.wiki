@@ -220,3 +220,10 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
     "project_id": 5  //当role具有global权限时，project_id应设置为0，表明有权操作所有project；否则，设为某一project的id，表明有权操作该project
 }
 ```
+
+### rolePrivileges
+
+方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET | /api/role_privileges | rolePrivilege | [role_id]: 返回某个Role的所有权限; | 返回Role的权限列表
+ POST | /api/role_privileges | rolePrivilege | rolePrivilege | 添加一个rolePrivilege
