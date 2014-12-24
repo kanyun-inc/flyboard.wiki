@@ -200,3 +200,20 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
     "scope": 2  //表示local权限，只能操作指定的Project
 }
 ```
+
+### user_role
+
+方法 | URL | 返回值 | 参数 | 说明
+ --- | --- | --- | --- | ---
+ GET | /api/user_roles | userRole | []
+
+
+### userRole
+
+```javascript
+{
+    "user_id": 1,
+    "role_id": 3,
+    "project_id": 5  //当role具有global权限时，project_id应设置为0，表明有权操作所有project；否则，设为某一project的id，表明有权操作该project
+}
+```
