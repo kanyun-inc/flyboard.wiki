@@ -1,4 +1,7 @@
 <b>注意：添加了用户认证后，单独发送api请求时需要带有token参数，token参数可通过接口"/api/users/token/:id"获得。</b>
+【例】
+添加token前：/api/projects
+添加token后：/api/projects?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpZCI
 
 ### records
 
