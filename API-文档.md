@@ -33,7 +33,7 @@ DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source�
  方法 | URL | 返回值 | 参数 | 说明
  --- | --- | --- | --- | ---
  GET | /api/data_sources | DataSource | [folder_id]: 返回属于某个folder的所有dataSource; [project_id]: 返回属于某个projet的dataSource; | folder_id参数：当folder_id为0，获取所有不属于任何folder的data_source，否则获取属于该folder_id的data_source
- GET | /api/data_sources/:id | DataSource  ｜ - | 根据 id 获取 dataSource
+ GET | /api/data_sources/:id | DataSource  | - | 根据 id 获取 dataSource
  POST | /api/data_sources | DataSource | - | 新建一个 dataSource
  PUT | /api/data_sources/:id | DataSource | DataSource | 更新 dataSource
  DELETE | /api/data_sources/:id | - | - | 删除 dataSource
