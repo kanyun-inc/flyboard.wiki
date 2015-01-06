@@ -12,7 +12,7 @@
 GET | /api/records/:id | Record | - | 获取某个Record
 GET  | /api/data_sources/:id/records| Record | [count / periodValue / limit]: 返回count个Record / 一段时期内的Record / 返回最近的limit个时间点的Record；[orderBy]：Record列表的顺序； [dimensions]: 指定dimension的值，筛选Record;| 返回某个data_source的所有records，limit参数可选，表示返回limit个Record
 DELETE | /api/records/:id | - | - | 删除record
-DELETE | /api/data_sources/:id/records | - | - | 批量删除某个data_source的所有record
+DELETE | /api/data_sources/:id/records | - | [year/month/day/hour/minute/second] | 批量删除满足条件的所有record
 
 #### Record
 ```javascript
