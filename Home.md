@@ -1,11 +1,11 @@
 # Flyboard
 
-Flyboard 是一套数据可视化系统。通常的数据可视化系统往往很复杂，并且为业务高度定制化，通用性差维护成本高（例如目前的 Cube 项目）。Flyboard 系统要解决这些问题，实现一个简单、通用的数据可视化系统。
+Flyboard is a data visualization system. Typically, a data visualization system is often complex and highly customized for business, with poor universality and high maintenance cost. Flyboard is a solution to this problem, which is simple and universal.
 
-Flybaord 的设计有以下特点：
+Features:
 
-* 开箱即用，外部依赖极少，几乎不需要配置即可运行
-* 以简驭繁，只需要极少的操作即可完成数据采集到呈现的一系列配置，并且所有的数据配置都可以通过 Web 来完成
-* 专注数据呈现，丰富的报表类型，强大的交互效果以及灵活的组件配置
-* 多产品支持，一套服务可以供多个不同的团队使用
+* few external dependencies, few configuration, just download and run it.
+* simple steps to collect and display your data, and all operations can be done in Web.
+* focus on data presentation, multiple types of chart, powerful interaction, flexible component configuration.
+* support multi-product, which means that the service can be used by multiple teams at the same time.
 
