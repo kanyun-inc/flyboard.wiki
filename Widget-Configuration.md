@@ -1,85 +1,85 @@
 The structure of `config` field for different widget types.
 
-## Spline(折线图)
+## Spline
 
-type: 1
+`type: 1`
 
-config配置如下
+`config` field:
 ```javascript
 {
-    "name": "24小时新增用户", // 标题
-    "limit": 100,  //记录条数
-    "maxThreshold": 90,  //可选，Y轴心最大值
-    "minThreshold": 0,   //可选，Y轴最小值
+    "name": "new users in 24 hours", // name
+    "limit": 100,  // the number of displayed records
+    "maxThreshold": 90,  // optional, max value of Y axis
+    "minThreshold": 0,   // optional, min value of Y axis
     "dataInfos": [{
          "id": 3
      },
      {
          "id": 4
-     }],  // 多个数据源
+     }],  // support multiple dataSources
     }
 }
 ```
 
-## Pie (饼图)
+## Pie
 
-type: 2
+`type: 2`
 
-config配置如下
+`config` field:
 ```javascript
 {
-    "name": "总用户",
+    "name": "all users",
     "dataInfos": [{
          "id": 3
      },
      {
          "id": 4
-     }],  // 多个数据源
+     }],  // support multiple dataSources
 }
 ```
 
-## Donut (环形图)
+## Donut
 
-type: 3
+`type: 3`
 
-config配置如下
+`config` field: 
 ```javascript
 {
-    "name": "短信到达率", // 标题
+    "name": "SMS arrival rate", // name
     "dataInfos": [{
         "id": 3
-    }] // 单数据源 id，保存为dataInfos的第一个元素
+    }] // array with 1 element, only support single dataSource
 }
 ```
 
-## Number(数字)
+## Number
 
-type: 4
+`type: 4`
+
+`config` configuration: 
+```javascript
+{
+    "name": "all users", // name
+    "dataInfos": [{
+        "id": 3
+    }] // array with 1 element, only support single dataSource
+}
+```
+
+## Column
+
+`type: 5`
 
 config配置如下：
 ```javascript
 {
-    "name": "总用户数", // 标题
-    "dataInfos": [{
-        "id": 3
-    }] // 单数据源 id，保存为dataInfos的第一个元素
-}
-```
-
-## Column (柱形图)
-
-type: 5
-
-config配置如下：
-```javascript
-{
-    "name": "中学用户", // 标题
-    "limit": 100, //查看记录条数
+    "name": "middle school users", // name
+    "limit": 100, // the number of displayed records
     "dataInfos": [{
          "id": 3
      },
      {
          "id": 4
-     }],  // 多个数据源
+     }],  // support multiple dataSources
 }
 ```
