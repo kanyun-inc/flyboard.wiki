@@ -13,8 +13,8 @@ Field | Type | Description
 --- | --- | --- 
 id | integer
 dashboard_id | integer (notNull) |
-type | integer (notNull) | the type of widget，eg. spline is 1, number is 4 (refer to [Widget Cinfiguration](https://github.com/yuantiku/flyboard/wiki/Widget-Configuration))
-config | text(JSON) (notNull)| widget  的配置，比如尺寸，位置
+type | integer (notNull) | the type of widget，eg. Spline is 1, Number is 4 ( refer to [Widget Configuration](https://github.com/yuantiku/flyboard/wiki/Widget-Configuration) )
+config | text(JSON) (notNull)| widget configuration ( refer to [Widget Configuration](https://github.com/yuantiku/flyboard/wiki/Widget-Configuration) )
 
 ### projects
 
