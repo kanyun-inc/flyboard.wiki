@@ -45,14 +45,14 @@ eg.
 }
 ```
 
-#### Step 3.  display data
+#### Step 3.  Display data
 ***
 ##### Widget
 
- | 单数据源Widget | 多数据源Widget
+ | single DataSource Widget | Multiple DataSource Widget
 --- | --- | --- 
-Widget | Number, Donut | Spline, Pie, Column
- 方案 | 单数据源；支持对“无维度”，“单维度”，“多维度”的“聚合（Splice）”；| 多数据源；支持2种模式，（1）“单数据源拆分（Drilldown）”模式，对一个数据源按某个维度拆分数据；（2）“多数据源聚合（Splice）”模式，每个数据源支持“无维度”，“单维度”，“多维度”的聚合
+Widget Type | Number, Donut | Spline, Pie, Column
+Mode | support 1 dataSoure. (1) 1 dataSource with no dimensions; (2) 1 dataSource with dimensions, for each dimension, you can choose 'aggregation', which will sum records with different value for that dimension, or you can specified value for the dimension, which will only display record that ；| 多数据源；支持2种模式，（1）“单数据源拆分（Drilldown）”模式，对一个数据源按某个维度拆分数据；（2）“多数据源聚合（Splice）”模式，每个数据源支持“无维度”，“单维度”，“多维度”的聚合
 
 
 Widget中保存的dimensions结构为：
