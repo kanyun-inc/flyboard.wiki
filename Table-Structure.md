@@ -2,7 +2,7 @@
 
 Field | Type | Description
 --- | --- | ---
-id | integer |
+id | integer | >auto generation
 name | string (notNull) | the name of dashboard
 created_at | datetime | 
 updated_at | datetime |
@@ -12,20 +12,20 @@ updated_at | datetime |
 Field | Type | Description
 --- | --- | --- 
 id | integer
-dashboard_id | integer (notNull) |
+dashboard_id | integer (notNull) | dashboard that the widget belongs to
 type | integer (notNull) | the type of widget，eg. Spline is 1, Number is 4 ( refer to [Widget Type](https://github.com/yuantiku/flyboard/wiki/Widget-Type) )
 config | text(JSON) (notNull)| widget configuration ( refer to [Widget Type](https://github.com/yuantiku/flyboard/wiki/Widget-Type) )
 
 ### projects
 
-project 用来给 data_source 分组，避免 data_source 名字冲突。
+data_source and dashboard must belong to a project. data_sources and dashboards of different projects are not related.
 
-字段 | 类型 | 说明
+Field | Type | Description
 --- | --- | ---
 id | integer | 
-name | string (notNull) | 项目名称
+name | string (notNull) | the name of project
 created_at | datetime | 
-updated_at | datetime |
+updated_at | datetime | 
 uuid | string (notNull，系统生成) | 全局唯一 id，用来标识这个数据源
 
 ### data_sources
