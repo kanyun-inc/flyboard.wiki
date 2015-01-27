@@ -4,8 +4,8 @@ The structure of `config` field for different widget types.
 
 `type: 1`
 
-`config` field:
 ```javascript
+config:
 {
     "name": "new users in 24 hours", // name
     "limit": 100,  // the number of displayed records
@@ -25,8 +25,8 @@ The structure of `config` field for different widget types.
 
 `type: 2`
 
-`config` field:
 ```javascript
+config:
 {
     "name": "all users",
     "dataInfos": [{
@@ -42,8 +42,8 @@ The structure of `config` field for different widget types.
 
 `type: 3`
 
-`config` field: 
 ```javascript
+config:
 {
     "name": "SMS arrival rate", // name
     "dataInfos": [{
@@ -56,8 +56,8 @@ The structure of `config` field for different widget types.
 
 `type: 4`
 
-`config` configuration: 
 ```javascript
+config:
 {
     "name": "all users", // name
     "dataInfos": [{
@@ -70,8 +70,8 @@ The structure of `config` field for different widget types.
 
 `type: 5`
 
-config配置如下：
 ```javascript
+config:
 {
     "name": "middle school users", // name
     "limit": 100, // the number of displayed records
