@@ -1,4 +1,4 @@
-The structure of `config` field for different widget types.
+The type and `config` field for different widget types.
 
 ## Spline
 
