@@ -18,7 +18,7 @@ copy `configs/database.example.js` to `configs/database.js`，then edit it.
 
 Then, run `npm run migrate:latest` to initial structure of tables.
 
-## Start Flyboard
+## Start Service
 
 ```bash
 $ DEBUG=flyboard supervisor bin/www
