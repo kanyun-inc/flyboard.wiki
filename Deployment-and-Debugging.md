@@ -16,7 +16,11 @@ $ npm install -g mocha supervisor
 
 copy `configs/database.example.js` to `configs/database.js`，then edit it.
 
-Then, run `npm run migrate:latest` to initial structure of tables.
+Then, 
+
+run `npm run migrate:make` to create a migration file, in which table configuration is edited.
+run `npm run migrate:latest` to run migration files, initialing tables structure.
+run `npm run migrate:rollback` to withdraw migration files run last time.
 
 #### Start Service
 
