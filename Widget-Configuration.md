@@ -1,4 +1,4 @@
-不同的 Widget 有着不同的 config
+The structure of `config` field for different widget types.
 
 ## Spline(折线图)
 
