@@ -1,29 +1,32 @@
 ###DataSource
 
-config字段中保存维度信息。
+The dimensions are configured in `config` field, at least 0 dimension, and at most 3 dimensions are supported.
 
 ```javascript
 {
     "config":{
-        "dimensions": [{     //可选
-            "key": "course",    //打Record时用到的维度参数名称
-            "name": "课程",
-            "type": "string"    //不需要填写，默认都是string
+        "dimensions": [      // optional
+       {
+            "key": "course",    // used when post new record
+            "name": "COURSE",
+            "type": "string"    // not need to fill in, default value
         },
        {
             "key": "class_time",
-            "name": "课时",
-            "type": "string"    //不需要填写，默认都是string
+            "name": "CLASS HOUR",
+            "type": "string"    // not need to fill in, default value
         },
-       }]
+       ...
+       ]
     }
 }
 ```
 
 ###Record
 
-打数据时加入维度信息，如：
+dimension value must be included when post record, and the number of dimensions must match.
 
+eg.
 ```javascript
 {
     "value": 100,
@@ -33,8 +36,8 @@ config字段中保存维度信息。
     "hour": 16,
     "minute": 0,
     "second": 0,
-    "course": 'english',
-    "class_time": "xxx"    //共2个维度，与dataSource中配置的维度个数一致，名称"course"与"class_time"，与dataSource中对应
+    "course": 'english',   // 1st dimension, the key of dimension, 'course', is used here
+    "class_time": "xxx"    // 2nd dimension, the key of dimension, 'class_time', is used here
 }
 ```
 
