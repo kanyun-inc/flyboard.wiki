@@ -7,7 +7,7 @@ The structure of `config` field for different widget types.
 ```javascript
 config:
 {
-    "name": "new users in 24 hours", // name
+    "name": "new users in 24 hours",  // name
     "limit": 100,  // the number of displayed records
     "maxThreshold": 90,  // optional, max value of Y axis
     "minThreshold": 0,   // optional, min value of Y axis
@@ -28,7 +28,7 @@ config:
 ```javascript
 config:
 {
-    "name": "all users",
+    "name": "all users",  // name
     "dataInfos": [{
          "id": 3
      },
@@ -45,10 +45,10 @@ config:
 ```javascript
 config:
 {
-    "name": "SMS arrival rate", // name
+    "name": "SMS arrival rate",  // name
     "dataInfos": [{
         "id": 3
-    }] // array with 1 element, only support single dataSource
+    }]  // array with 1 element, only support single dataSource
 }
 ```
 
@@ -59,10 +59,10 @@ config:
 ```javascript
 config:
 {
-    "name": "all users", // name
+    "name": "all users",  // name
     "dataInfos": [{
         "id": 3
-    }] // array with 1 element, only support single dataSource
+    }]  // array with 1 element, only support single dataSource
 }
 ```
 
@@ -73,8 +73,8 @@ config:
 ```javascript
 config:
 {
-    "name": "middle school users", // name
-    "limit": 100, // the number of displayed records
+    "name": "middle school users",  // name
+    "limit": 100,  // the number of displayed records
     "dataInfos": [{
          "id": 3
      },
