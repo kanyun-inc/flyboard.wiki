@@ -1,19 +1,19 @@
 ### dashboards
 
-字段 | 类型 | 说明
+Field | Type | Description
 --- | --- | ---
 id | integer |
-name | string (notNull) | dashboard 的名字
+name | string (notNull) | the name of dashboard
 created_at | datetime | 
 updated_at | datetime |
 
 ### widgets
 
-字段 | 类型 | 说明
+Field | Type | Description
 --- | --- | --- 
 id | integer
-dashboard_id | integer (notNull) | 关联 dashboard 的 id
-type | integer (notNull) | widget 的类型，例如 number, bar chart, pie chart 等等
+dashboard_id | integer (notNull) |
+type | integer (notNull) | the type of widget，eg. spline is 1, number is 4 (refer to [Widget Cinfiguration](https://github.com/yuantiku/flyboard/wiki/Widget-Configuration))
 config | text(JSON) (notNull)| widget  的配置，比如尺寸，位置
 
 ### projects
