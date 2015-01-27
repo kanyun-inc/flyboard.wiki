@@ -4,6 +4,7 @@
 
 The dimensions are configured in `config` field, at least 0 dimension, and at most 3 dimensions are supported.
 
+eg.
 ```javascript
 {
     "config":{
@@ -47,32 +48,47 @@ eg.
 
 #### Step 3.  Display data
 ***
+
+For dataSource with dimensions, we can choose **different mode** for **each dimension**, then we can display different data with the same dataSource.
+
+##### Computing Mode According to dimension
+Computing Mode | Description
+--- | ----
+sum | for records with same date_time, but different value for the dimension, the sum of them will be displayed, as if they are one record
+specify | specify the value of dimension, only the records that match will be displayed
+ignore | before split, the dataSource will be displayed as one line, after split, the dataSource will be displayed as several lines, records with the same value for the dimension will be in the same line. So, if theres 2 dimension, with 2 values, and both 'split', there will be 2*2 lines.
+
 ##### Widget
 
  | single DataSource Widget | Multiple DataSource Widget
 --- | --- | --- 
 Widget Type | Number, Donut | Spline, Pie, Column
-Mode | support 1 dataSoure. (1) 1 dataSource with no dimensions; (2) 1 dataSource with dimensions, for each dimension, you can choose 'aggregation', which will sum records with different value for that dimension, or you can specified value for the dimension, which will only display record that ；| 多数据源；支持2种模式，（1）“单数据源拆分（Drilldown）”模式，对一个数据源按某个维度拆分数据；（2）“多数据源聚合（Splice）”模式，每个数据源支持“无维度”，“单维度”，“多维度”的聚合
+Mode | support one dataSource. 1.  One dataSource with no dimensions;  2.  One dataSource with dimensions, for each dimension, 'sum' or 'specify' can be chosen. | support multiple dataSources. 1.  One dataSource, if has dimensions, 'sum', 'specify', or 'split' can be chosen;  2.  Multiple dataSources, if dataSource has dimensions, 'sum', 'specify' can be chosen
 
 
-Widget中保存的dimensions结构为：
+eg. Multiple DataSource example 2:
 
 ```javascript
 {
     "config":{
-        "dataInfos":[{
-            "id": 3,
-            "dimensions": [{     //可选
-                "key": "course",    //打Record时用到的维度参数名称
-                "name": "课程",
-                "type": "string"    //不需要填写，默认都是string
-                },
-               {
-                "key": "class_time",
-                "name": "课时",
-                "type": "string"    //不需要填写，默认都是string
-             }]
-        }]
+        "dataInfos":[
+            {
+                "id": 1        // dataSource with no dimensions
+            },
+            {                  // dataSource with 2 dimensions
+                "id": 3,
+                "dimensions": [{
+                    "key": "course",
+                    "name": "COURSE",
+                    "value": "math"    // 'specify'
+                    },
+                   {
+                    "key": "class_time",
+                    "name": "课时",
+                    "value": "sum"    // 'sum'
+                 }]
+            }
+        ]
     }
 }
 ```
