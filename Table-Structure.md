@@ -11,7 +11,7 @@ updated_at | datetime | | system auto
 
 Field | Type | Description | Generation
 --- | --- | ---  | ---
-id | integer | system auto
+id | integer | | system auto
 dashboard_id | integer (notNull) | dashboard that the widget belongs to | 
 type | integer (notNull) | the type of widget，eg. Spline is 1, Number is 4 ( refer to [Widget Type](https://github.com/yuantiku/flyboard/wiki/Widget-Type) ) | 
 config | text(JSON) (notNull)| widget configuration ( refer to [Widget Type](https://github.com/yuantiku/flyboard/wiki/Widget-Type) ) |
