@@ -66,7 +66,68 @@ Widget Type | Number, Donut | Spline, Pie, Column
 Mode | support one dataSource. 1.  One dataSource with no dimensions;  2.  One dataSource with dimensions, for each dimension, 'sum' or 'specify' can be chosen. | support multiple dataSources. 1.  One dataSource, if has dimensions, 'sum', 'specify', or 'split' can be chosen;  2.  Multiple dataSources, if dataSource has dimensions, 'sum', 'specify' can be chosen
 
 
-eg. Multiple DataSource example 2:
+eg. 
+
+Single DataSource example 1:
+```javascript
+{
+    "config":{
+        "dataInfos":[
+            {
+                "id": 1        // dataSource with no dimensions
+            }
+        ]
+    }
+}
+```
+
+Single DataSource example 2:
+```javascript
+{
+    "config":{
+        "dataInfos":[
+            {                  // dataSource with 2 dimensions
+                "id": 3,
+                "dimensions": [{
+                    "key": "course",
+                    "name": "COURSE",
+                    "value": "math"    // 'specify'
+                    },
+                   {
+                    "key": "class_time",
+                    "name": "课时",
+                    "value": "sum"    // 'sum'
+                 }]
+            }
+        ]
+    }
+}
+```
+
+Multiple DataSource example 1:
+```javascript
+{
+    "config":{
+        "dataInfos":[
+            {                  // dataSource with 2 dimensions
+                "id": 3,
+                "dimensions": [{
+                    "key": "course",
+                    "name": "COURSE",
+                    "value": "ignore"    // 'ignore'
+                    },
+                   {
+                    "key": "class_time",
+                    "name": "课时",
+                    "value": "sum"    // 'sum'
+                 }]
+            }
+        ]
+    }
+}
+```
+
+Multiple DataSource example 2:
 
 ```javascript
 {
