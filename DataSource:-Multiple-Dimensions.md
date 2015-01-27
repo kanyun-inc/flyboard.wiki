@@ -1,4 +1,6 @@
-###DataSource      -- How to Configure
+-- How to Configure --
+***
+###DataSource
 
 The dimensions are configured in `config` field, at least 0 dimension, and at most 3 dimensions are supported.
 
