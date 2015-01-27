@@ -1,8 +1,8 @@
-The type and `config` field for different widget types.
+The `type` and `config` field for different widget types.
 
 ## Spline
 
-`type: 1`
+type: `1`
 
 ```javascript
 config:
@@ -23,7 +23,7 @@ config:
 
 ## Pie
 
-`type: 2`
+type: `2`
 
 ```javascript
 config:
@@ -40,7 +40,7 @@ config:
 
 ## Donut
 
-`type: 3`
+type: `3`
 
 ```javascript
 config:
@@ -54,7 +54,7 @@ config:
 
 ## Number
 
-`type: 4`
+type: `4`
 
 ```javascript
 config:
@@ -68,7 +68,7 @@ config:
 
 ## Column
 
-`type: 5`
+type: `5`
 
 ```javascript
 config:
