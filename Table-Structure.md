@@ -36,7 +36,7 @@ id | integer |
 project_id | integer (notNull) | id of the project that dataSource belongs to
 name | string (notNull) |
 key | string  (notNull) |
-config | text(JSON) | configuration of dataSource, eg. dimensions ( refer to [DataSource - Multiple Dimension](https://github.com/yuantiku/flyboard/wiki/DataSource:-Multiple-Dimensions) )
+config | text(JSON) | configuration of dataSource, eg. dimensions ( refer to [DataSource: Multiple Dimension](https://github.com/yuantiku/flyboard/wiki/DataSource:-Multiple-Dimensions) )
 
 ### records
 
