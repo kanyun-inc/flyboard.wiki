@@ -1,4 +1,4 @@
-#### 1.  Configure
+#### Step 1.  Configure
 ***
 ##### DataSource
 
@@ -24,7 +24,7 @@ The dimensions are configured in `config` field, at least 0 dimension, and at mo
 }
 ```
 
-#### 2.  Prepare data
+#### Step 2.  Prepare data
 ***
 ##### Record
 
@@ -45,7 +45,7 @@ eg.
 }
 ```
 
-#### 3.  display data
+#### Step 3.  display data
 ***
 ##### Widget
 
