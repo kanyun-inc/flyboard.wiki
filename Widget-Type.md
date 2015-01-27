@@ -4,6 +4,7 @@ The `type` and `config` field for different widget types.
 
 type: `1`
 
+
 ```javascript
 config:
 {
