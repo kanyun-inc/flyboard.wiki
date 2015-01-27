@@ -1,6 +1,6 @@
-**How to Configure**
+#### How to Configure
 ***
-#####DataSource
+##### DataSource
 
 The dimensions are configured in `config` field, at least 0 dimension, and at most 3 dimensions are supported.
 
@@ -24,9 +24,9 @@ The dimensions are configured in `config` field, at least 0 dimension, and at mo
 }
 ```
 
-How to Prepare data
+#### How to Prepare data
 ***
-#####Record
+##### Record
 
 dimension value must be included when post record, and the number of dimensions must match.
 
@@ -45,9 +45,9 @@ eg.
 }
 ```
 
-How to display data
+#### How to display data
 ***
-#####Widget
+##### Widget
 
  | 单数据源Widget | 多数据源Widget
 --- | --- | --- 
