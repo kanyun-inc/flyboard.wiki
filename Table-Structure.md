@@ -64,7 +64,7 @@ dim3 | string | 3rd dimension, optional
 Field | Type | Description
 --- | --- | ---
 id | integer | 
-email | string | based on passport module, the user system supports the third party platform account login, and the email is used to identify user
+email | string | based on passport module, the user system supports the third party platform account to log in, and the email is used to identify user
 salt | string | random string, used to generate user's token
 
 ### roles
