@@ -29,15 +29,15 @@ Flyboard has the following modules.
 ```
 +-----------------------------+                                                      
 |                             |                                                      
-|          Dashboard          |    <----- 前端用户访问，查看数据                                                     
+|          Dashboard          |    <----- general user, access data
 |                             |                                                      
 +-----------------------------+                                                      
 |                             |                                                      
-|    Dashboard Configuration  |    <----- 项目经理，配置数据项如何展示                                                  
+|    Dashboard Configuration  |    <----- project manager, configure view
 |                             |                                                      
 +-----------------------------+                                                      
 |                             |                                                      
-|   Data Item Configuration   |    <----- 开发人员，创建、删除、编辑数据项                                                  
+|   Data Item Configuration   |    <----- developer, create, delete, edit dataSource
 |                             |                                                      
 +-----------------------------+                                                      
 |                             |                                                      
