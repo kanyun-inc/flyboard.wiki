@@ -73,7 +73,7 @@ Field | Type | Description
 --- | --- | ---
 id | integer |
 name | string |
-scope | integer | can be 1 or 2. 1 represent global permission, 1 represent local permission.
+scope | integer | can be 1 or 2. 2 represents global permission, 1 represents local permission.
 
 ### role_privilege
 
