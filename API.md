@@ -9,7 +9,7 @@ After User Authentication is added to flyboard, the param 'token' should be adde
 
 ***
 
-# API for Invisualization
+# API for Visualization
 
 ### records
 
