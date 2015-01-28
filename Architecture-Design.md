@@ -7,20 +7,20 @@ There are 5 important concepts: **Dashboard**, **Widget**, **DataSource**, **Rec
 **DataSource** and **Record** are related with data storage, **DataSource** represents a kind of data, **Record** represents real data for one DataSource.
 
 ```
-                                project A
-                           _________|________
-                          |                  |
-                 dashboard 1			     dataSource 1
-        +------------+-------------+      _______|_______
-        |        ___ |      _      |     |   |   |       |
-        |     __/    |     |/|     |     r1  r2  r3  ...          
-        |    /       |     |/|     |     
-        |   /   _    |     |/|     |                     
-        |__/   / \__ |     |/|_    |                     
-        |_____/      |     |/| |   |                     
-        |            |     |/| |   |
-        +--------------------------+
-           widget 1      widget 2
+                                    project A
+                               _________|________
+                              |                  |
+                     dashboard 1			     dataSource 1
+            +------------+-------------+      _______|_______
+            |        ___ |      _      |     |   |   |       |
+            |     __/    |     |/|     |     r1  r2  r3  ...          
+            |    /       |     |/|     |     
+            |   /   _    |     |/|     |                     
+            |__/   / \__ |     |/|_    |                     
+            |_____/      |     |/| |   |                     
+            |            |     |/| |   |
+            +--------------------------+
+               widget 1      widget 2
 ```
 		 
 #Module
