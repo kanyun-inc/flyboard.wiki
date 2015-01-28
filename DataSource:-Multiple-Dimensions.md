@@ -10,7 +10,7 @@ eg.
     "config":{
         "dimensions": [      // optional
        {
-            "key": "course",    // used when post new record
+            "key": "course",
             "name": "COURSE",
             "type": "string"    // not need to fill in, default value
         },
@@ -51,19 +51,18 @@ eg.
 
 For dataSource with dimensions, we can choose **different mode** for **each dimension**, then we can display different data with the same dataSource.
 
-##### Computing Mode According to dimension
-Computing Mode | Description
+Mode | Description
 --- | ----
 sum | for records with same date_time, but different value for the dimension, the sum of them will be displayed, as if they are one record
 specify | specify the value of dimension, only the records that match will be displayed
-ignore | before split, the dataSource will be displayed as one line, after split, the dataSource will be displayed as several lines, records with the same value for the dimension will be in the same line. So, if theres 2 dimension, with 2 values, and both 'split', there will be 2*2 lines.
+ignore | split record list. Before split, there is one group of data for the dataSource, and one line will be displayed in spline; After split, there will be several groups of data for the dataSource, and several lines will be displayed in spline, records with the same value for the dimension will be in the same line. <br> eg. if theres 2 dimension, with 2 values, and both 'split', there will be 2*2 lines.
 
 ##### Widget
 
- | single DataSource Widget | Multiple DataSource Widget
+－ | single DataSource Widget | Multiple DataSource Widget
 --- | --- | --- 
 Widget Type | Number, Donut | Spline, Pie, Column
-Mode | support one dataSource. 1.  One dataSource with no dimensions;  2.  One dataSource with dimensions, for each dimension, 'sum' or 'specify' can be chosen. | support multiple dataSources. 1.  One dataSource, if has dimensions, 'sum', 'specify', or 'split' can be chosen;  2.  Multiple dataSources, if dataSource has dimensions, 'sum', 'specify' can be chosen
+Mode | support one dataSource. <br> 1.  One dataSource with no dimensions;  <br> 2.  One dataSource with dimensions, for each dimension, 'sum' or 'specify' can be chosen. | support multiple dataSources. <br> 1.  One dataSource, if has dimensions, 'sum', 'specify', or 'split' can be chosen; <br>  2.  One or Multiple dataSources, if dataSource has dimensions, 'sum', 'specify' can be chosen
 
 
 eg. 
@@ -95,7 +94,7 @@ Single DataSource example 2:
                     },
                    {
                     "key": "class_time",
-                    "name": "课时",
+                    "name": "CLASS HOUR",
                     "value": "sum"    // 'sum'
                  }]
             }
@@ -118,7 +117,7 @@ Multiple DataSource example 1:
                     },
                    {
                     "key": "class_time",
-                    "name": "课时",
+                    "name": "CLASS HOUR",
                     "value": "sum"    // 'sum'
                  }]
             }
@@ -145,7 +144,7 @@ Multiple DataSource example 2:
                     },
                    {
                     "key": "class_time",
-                    "name": "课时",
+                    "name": "CLASS HOUR",
                     "value": "sum"    // 'sum'
                  }]
             }
